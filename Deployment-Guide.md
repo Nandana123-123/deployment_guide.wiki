@@ -1,4 +1,6 @@
-This guide explains how to deploy, update, verify, and tear down the secure CSPM Trust Graph on AWS. It assumes tools are already installed and infra/terraform.tfvars exists (see the installation guide for first-time setup).
+# Deployment Guide
+
+This guide explains how to deploy, update, verify, and tear down the secure CSPM Trust Graph on AWS. It assumes tools are already installed and `infra/terraform.tfvars` exists (see the [Installation Guide](Installation-Guide)). Application capabilities (dual fixtures, graphs, Learn pack, admin/viewer RBAC) are described in **[Features Added](Features-Added)**.
 
 Always run commands from:
 
@@ -93,10 +95,11 @@ Demo login is created in Cognito (demo@<owner>.sandbox) with password from demo_
 Verify deployment
 Functional checks in the browser (as admin):
 
-Dashboard shows role admin and an active fixture.
-Use enterprise (~500 assets) updates counts.
-Inventory → open an asset → normalized fields and neighborhood graph load.
-Learn → Raw → normalized → JSON appears (not endless “Loading…”).
+Dashboard shows **role admin**, active fixture, and `/api/me` + `/api/fixtures` behave correctly.
+Switch to **enterprise** (~500 assets); counts update without redeploying infra.
+Inventory → open an asset → **normalized** trust-graph fields and **neighborhood** graph load.
+Findings → toxic-combo path links to related inventory assets when present in snapshot.
+Learn → Raw → normalized → JSON appears (not endless “Loading…”); Overview shows snapshot stats; SQL/Cypher labs work within cloud template/SELECT limits.
 Automated checks:
 
 

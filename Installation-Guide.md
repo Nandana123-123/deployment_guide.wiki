@@ -1,4 +1,6 @@
-This guide covers installing tools, configuring AWS for the sandbox, deploying the CSPM Trust Graph to the cloud, and optionally running the full local stack with Docker. Run cloud steps from secure-sandbox-deploy inside your deployment_guide folder (for example deployment_guide-main).
+# Installation Guide
+
+This guide covers installing tools, configuring AWS for the sandbox, deploying the CSPM Trust Graph to the cloud, and optionally running the full local stack with Docker (Neo4j, arbitrary Cypher, full Postgres — see **[Features Added](Features-Added)**). Run cloud steps from `secure-sandbox-deploy` inside your deployment_guide folder (for example `deployment_guide-main`).
 
 **# Part A — Prerequisites**
 On your Windows machine, install:
